@@ -32,4 +32,7 @@
 
 ### 3. Cambio de la version de Java en el Build Path
 
-### 4. Inserccion de los JARs: jstl , servlet-api, standar
+### 4. Inserccion de los JARs: 
+jstl , servlet-api, standar
+
+### 5. Actulizar proyecto Maven --> Update Maven Project
