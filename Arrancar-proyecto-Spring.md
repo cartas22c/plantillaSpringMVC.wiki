@@ -118,4 +118,4 @@
 ### 4. Inserccion de los JARs: 
 jstl , servlet-api, standar
 
-### 5. Actulizar proyecto Maven --> Update Maven Project
+### 5. Actualizar proyecto Maven --> Update Maven Project
