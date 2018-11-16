@@ -1,6 +1,6 @@
 ## Creacion del proyecto Spring MVC
 
-### 1. Insertar en el pom las siguientes lineas para forzar el uso del compilardor 1.8: (Tambien podemos poner las versiones de las dependencias.)
+### 1. Insertar en el pom las siguientes lineas para forzar el uso del compilador 1.8: (Tambien podemos poner las versiones de las dependencias.)
 
 	<properties>
 		<maven.compiler.source>1.8</maven.compiler.source>
