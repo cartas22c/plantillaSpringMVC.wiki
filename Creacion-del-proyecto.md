@@ -9,7 +9,13 @@
 		<maven.compiler.target>1.8</maven.compiler.target>
 	</properties>
 
-2. Insertar en el pom la dependencia de Spring:
+2. Insertar en el pom las dependencias de Spring:
+               <dependency>
+			<groupId>org.springframework</groupId>
+			<artifactId>spring-context</artifactId>
+			<version>5.1.2.RELEASE</version>
+		</dependency>
+
                 <dependency>
 			<groupId>org.springframework</groupId>
 			<artifactId>spring-context</artifactId>
