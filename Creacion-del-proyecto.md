@@ -1,6 +1,4 @@
-# Welcome to the plantillaSpringMVC wiki!
-
-## Creacion del proyecto
+## Creacion del proyecto Spring MVC
 
 
 ### 1. Insertar en el pom las siguientes lineas para forzar el uso del compilardor 1.8:
